@@ -4,7 +4,7 @@ I am a Computer Science graduate specializing in backend software engineering, s
 
 ### Core Technical Stack
 - **Languages:**  JavaScript/TypeScript, Python, Java, SQL (MySQL)
-- **Frameworks & Tools:** Android Studio, Git, Docker
+- **Frameworks & Tools:** NextJS, Android Studio, Git, Docker
 - **CS Foundations:** Multi-threaded Concurrency, Database Schema Normalization, Network Programming (TCP/IP), RESTful API Design
 
 ### Connect with Me
